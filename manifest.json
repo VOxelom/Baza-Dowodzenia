@@ -1,0 +1,20 @@
+{
+"name":"Baza Dowodzenia nad zakłóceniami",
+"short_name":"Baza Zakłóceń",
+"description":"System aktywnej stabilizacji częstotliwości łącza i tłumienia zakłóceń sieciowych",
+"start_url":"./index.html",
+"scope":"./",
+"display":"standalone",
+"orientation":"portrait-primary",
+"background_color":"#OaOe17",
+"theme_color":"#OaOe17",
+"categories":["utilities","productivity"],
+"icons":[
+{
+"src":"./icon.svg",
+"sizes":"192x192 512x512 any",
+"type":"image/svg+xml",
+"purpose":"any maskable"
+}
+]
+}
